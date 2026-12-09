@@ -1,0 +1,41 @@
+# ---------------- Unity 生成物 ----------------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# ---------------- IDE / 生成文件 ----------------
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ---------------- 系统文件 ----------------
+.DS_Store
+Thumbs.db
+
+# ---------------- 密钥（绝不提交） ----------------
+.env
+.env*
+!.env.example
+*.key
+Tools/DifyProxy/.env.local
+
+# ---------------- 只保留本次原型 ----------------
+# Chop Chop 原有美术/音频资源约 1.8GB，不纳入本仓库；
+# 需要完整工程时从官方 open-project-1 仓库补齐即可。
+/Assets/*
+!/Assets/WutheringPrototype/

@@ -1,0 +1,181 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b725e9f53a262f43a65dc46499fb5a3, type: 3}
+  m_Name: RoomDatabase
+  m_EditorClassIdentifier: 
+  sceneId: room_wuthering_bedroom_01
+  openingObjective: "\u8C03\u67E5\u8FD9\u95F4\u623F\u95F4\u3002"
+  controlHints:
+  - "WASD \u79FB\u52A8\u89D2\u8272"
+  - "\u6309\u4F4F\u9F20\u6807\u53F3\u952E\u62D6\u52A8\u65CB\u8F6C\u955C\u5934"
+  - "\u6EDA\u8F6E\u7F29\u653E\u89C6\u89D2"
+  - "\u5DE6\u952E\u70B9\u51FB\u7269\u54C1\u8FDB\u884C\u8C03\u67E5"
+  - "Tab \u67E5\u770B\u8C03\u67E5\u7B14\u8BB0"
+  - "Esc \u9000\u51FA\u89C2\u5BDF\u6216\u5BF9\u8BDD"
+  - "F \u6062\u590D\u9ED8\u8BA4\u955C\u5934"
+  entries:
+  - id: desk_main
+    displayName: "\u4E66\u684C"
+    description: "\u4E00\u5F20\u65E7\u4E66\u684C\uFF0C\u684C\u9762\u88AB\u53CD\u590D\u64E6\u62ED\u8FC7\uFF0C\u8FB9\u89D2\u6709\u4E00\u9053\u6DF1\u6DF1\u7684\u523B\u75D5\u3002\u62BD\u5C49\u534A\u5F00\u7740\uFF0C\u91CC\u9762\u585E\u7740\u51E0\u5F20\u6CA1\u5199\u5B8C\u7684\u4FE1\u7EB8\u3002"
+    kind: 0
+    clueId: clue_letter
+    clueText: "\u4FE1\u7EB8\u4E0A\u7684\u843D\u6B3E\u88AB\u53CD\u590D\u5212\u6389\uFF0C\u53EA\u5269\u4E0B\u4E00\u4E2A\u6A21\u7CCA\u7684\u59D3\u6C0F\u3002"
+    grantedItemId: 
+    memoryId: 
+    memoryText: 
+    aiFocusTag: 
+  - id: desk_note
+    displayName: "\u684C\u4E0A\u7684\u7B14\u8BB0\u672C"
+    description: "\u4E00\u672C\u8584\u8584\u7684\u7B14\u8BB0\u672C\u538B\u5728\u4FE1\u7EB8\u4E0B\u9762\uFF0C\u5C01\u76AE\u88AB\u4EBA\u7528\u6307\u7532\u6390\u51FA\u4E86\u75D5\u8FF9\u3002"
+    kind: 1
+    clueId: clue_note
+    clueText: "\u7B14\u8BB0\u672C\u6700\u540E\u51E0\u9875\u5199\u7740\u4E00\u4E2A\u53CD\u590D\u51FA\u73B0\u7684\u540D\u5B57\uFF0C\u7B14\u8FF9\u8D8A\u6765\u8D8A\u7528\u529B\u3002"
+    grantedItemId: item_notebook
+    memoryId: 
+    memoryText: 
+    aiFocusTag: 
+  - id: wardrobe_main
+    displayName: "\u8863\u67DC"
+    description: "\u9AD8\u5927\u7684\u6728\u8D28\u8863\u67DC\uFF0C\u67DC\u95E8\u5173\u5F97\u5F88\u7D27\u3002\u5176\u4E2D\u4E00\u6247\u95E8\u7F1D\u91CC\u5939\u7740\u4E00\u5C0F\u622A\u5E03\u6599\u7684\u8FB9\u89D2\u3002"
+    kind: 0
+    clueId: clue_wardrobe
+    clueText: "\u8863\u67DC\u6700\u91CC\u4FA7\u6302\u7740\u4E00\u4EF6\u4E0D\u5C5E\u4E8E\u8FD9\u95F4\u5C4B\u5B50\u7684\u65E7\u5916\u5957\uFF0C\u53E3\u888B\u91CC\u6709\u4E00\u5F20\u53BB\u5F80\u57CE\u91CC\u7684\u65E7\u8F66\u7968\u3002"
+    grantedItemId: 
+    memoryId: 
+    memoryText: 
+    aiFocusTag: 
+  - id: bed_main
+    displayName: "\u5E8A"
+    description: "\u5E8A\u94FA\u6574\u7406\u5F97\u4E00\u4E1D\u4E0D\u82DF\uFF0C\u50CF\u5F88\u4E45\u6CA1\u6709\u4EBA\u7761\u8FC7\uFF0C\u53C8\u50CF\u521A\u521A\u88AB\u4EBA\u523B\u610F\u629A\u5E73\u3002"
+    kind: 0
+    clueId: clue_bed
+    clueText: "\u6795\u5934\u4E0B\u9762\u6709\u660E\u663E\u7684\u538B\u75D5\uFF0C\u5E8A\u5355\u662F\u65B0\u6362\u7684\uFF0C\u8FB9\u89D2\u5374\u8FD8\u6CA1\u6709\u585E\u597D\u3002"
+    grantedItemId: 
+    memoryId: 
+    memoryText: "\uFF08\u8BB0\u5FC6\uFF09\u4F60\u5728\u8FD9\u5F20\u5E8A\u4E0A\u53D1\u8FC7\u4E00\u573A\u9AD8\u70E7\u3002\u6709\u4EBA\u6574\u591C\u5750\u5728\u5E8A\u8FB9\uFF0C\u7528\u624B\u80CC\u8BD5\u4F60\u989D\u5934\u7684\u6E29\u5EA6\u3002\n\u5929\u4EAE\u65F6\u90A3\u4E2A\u4EBA\u5DF2\u7ECF\u8D70\u4E86\uFF0C\u53EA\u5728\u6795\u8FB9\u7559\u4E0B\u4E00\u679A\u7EBD\u6263\u3002"
+    aiFocusTag: 
+  - id: low_cabinet
+    displayName: "\u77EE\u67DC"
+    description: "\u77EE\u67DC\u4E0A\u843D\u4E86\u4E00\u5C42\u8584\u7070\uFF0C\u53EA\u6709\u4E00\u5904\u88AB\u53CD\u590D\u64E6\u62ED\u8FC7\u7684\u75D5\u8FF9\u3002"
+    kind: 0
+    clueId: clue_cabinet
+    clueText: "\u77EE\u67DC\u62BD\u5C49\u91CC\u653E\u7740\u4E00\u628A\u94A5\u5319\uFF0C\u94A5\u5319\u67C4\u4E0A\u523B\u7740\u4E00\u4E2A\u6570\u5B57\uFF1A7\u3002"
+    grantedItemId: 
+    memoryId: 
+    memoryText: 
+    aiFocusTag: 
+  - id: desk_chair
+    displayName: "\u6905\u5B50"
+    description: "\u4E00\u628A\u666E\u901A\u7684\u6728\u6905\uFF0C\u79BB\u4E66\u684C\u7684\u8DDD\u79BB\u6BD4\u6B63\u5E38\u4F7F\u7528\u65F6\u8981\u8FDC\u4E00\u4E9B\u3002"
+    kind: 0
+    clueId: 
+    clueText: 
+    grantedItemId: 
+    memoryId: 
+    memoryText: 
+    aiFocusTag: 
+  - id: nightstand
+    displayName: "\u5E8A\u5934\u67DC"
+    description: "\u5E8A\u5934\u67DC\u4E0A\u653E\u7740\u4E00\u76CF\u5C0F\u706F\uFF0C\u706F\u7F69\u5185\u4FA7\u6709\u88AB\u718F\u9ED1\u7684\u75D5\u8FF9\u3002"
+    kind: 0
+    clueId: 
+    clueText: 
+    grantedItemId: 
+    memoryId: 
+    memoryText: 
+    aiFocusTag: 
+  - id: window
+    displayName: "\u7A97"
+    description: "\u7A97\u5916\u7684\u96E8\u4E00\u76F4\u6CA1\u6709\u505C\u3002\u73BB\u7483\u4E0A\u6709\u96FE\u6C14\uFF0C\u50CF\u662F\u6709\u4EBA\u628A\u624B\u8D34\u5728\u4E0A\u9762\u5F88\u4E45\u3002"
+    kind: 0
+    clueId: 
+    clueText: 
+    grantedItemId: 
+    memoryId: 
+    memoryText: 
+    aiFocusTag: 
+  - id: npc_housekeeper
+    displayName: "\u5973\u7BA1\u5BB6"
+    description: "\u5979\u7AD9\u5728\u95E8\u8FB9\uFF0C\u770B\u7740\u4F60\u7684\u52A8\u4F5C\uFF0C\u50CF\u662F\u65E9\u5C31\u77E5\u9053\u4F60\u4F1A\u6765\u3002"
+    kind: 2
+    clueId: 
+    clueText: 
+    grantedItemId: 
+    memoryId: 
+    memoryText: 
+    aiFocusTag: 
+  items:
+  - id: item_notebook
+    displayName: "\u7B14\u8BB0\u672C"
+    description: "\u4E00\u672C\u8584\u8584\u7684\u7B14\u8BB0\u672C\uFF0C\u6700\u540E\u51E0\u9875\u5199\u7740\u4E00\u4E2A\u53CD\u590D\u51FA\u73B0\u7684\u540D\u5B57\u3002"
+    iconGlyph: "\u25A4"
+    iconColor: {r: 0.95, g: 0.85, b: 0.55, a: 1}
+    usableInDialogue: 1
+  events:
+  - id: event_memory_first
+    displayName: "\u7B2C\u4E00\u6BB5\u8BB0\u5FC6 \xB7 \u96E8\u591C"
+    requiredEntryIds:
+    - desk_main
+    - desk_note
+    requiredItemIds:
+    - item_notebook
+    requiredClueIds:
+    - clue_letter
+    requiredNpcTalks: 1
+    completedObjective: "\u4F60\u5DF2\u7ECF\u62FC\u51FA\u7B2C\u4E00\u6BB5\u8BB0\u5FC6\uFF0C\u53EF\u4EE5\u7EE7\u7EED\u68C0\u67E5\u623F\u95F4\u7684\u5176\u4ED6\u89D2\u843D\u3002"
+    memoryTitle: "\u8BB0\u5FC6\u7247\u6BB5 \xB7 \u96E8\u591C"
+    memoryText: "\u2026\u2026\u90A3\u5E74\u96E8\u5F88\u5927\u3002\u8D70\u5ECA\u5C3D\u5934\u7684\u623F\u95F4\u4E00\u76F4\u9501\u7740\uFF0C\u6709\u4EBA\u628A\u4FE1\u4ECE\u95E8\u7F1D\u585E\u8FDB\u53BB\uFF0C\u53C8\u4ECE\u91CC\u9762\u628A\u95E8\u9876\u4F4F\u3002\n\u4F60\u6CA1\u6709\u770B\u6E05\u90A3\u4E2A\u4EBA\u7684\u8138\uFF0C\u53EA\u8BB0\u5F97\u5730\u4E0A\u6709\u4E00\u5C0F\u7247\u88AB\u6253\u6E7F\u7684\u7EB8\u3002"
+    unlockedClueId: clue_memory_rain
+    unlockedClueText: "\u96E8\u591C\u90A3\u5929\uFF0C\u623F\u95F4\u91CC\u4E0D\u6B62\u4E00\u4E2A\u4EBA\u3002"
+    oneShot: 1
+  - id: event_room_surveyed
+    displayName: "\u623F\u95F4\u5DF2\u88AB\u770B\u904D"
+    requiredEntryIds:
+    - bed_main
+    - wardrobe_main
+    - low_cabinet
+    requiredItemIds: []
+    requiredClueIds: []
+    requiredNpcTalks: 0
+    completedObjective: "\u623F\u95F4\u7684\u89D2\u843D\u90FD\u770B\u8FC7\u4E86\u3002\u4E5F\u8BB8\u8BE5\u628A\u7EBF\u7D22\u4E32\u8D77\u6765\u3002"
+    memoryTitle: "\u8C03\u67E5\u8BB0\u5F55"
+    memoryText: "\u5E8A\u3001\u8863\u67DC\u3001\u77EE\u67DC\u2014\u2014\u8FD9\u4E09\u5904\u90FD\u5728\u8BF4\u8C0E\u3002\u6709\u4EBA\u60F3\u8BA9\u8FD9\u95F4\u5C4B\u5B50\u770B\u8D77\u6765\u50CF\u6CA1\u6709\u4EBA\u4F4F\u8FC7\u3002"
+    unlockedClueId: clue_room_lies
+    unlockedClueText: "\u623F\u95F4\u88AB\u4EBA\u523B\u610F\u6574\u7406\u8FC7\uFF0C\u65F6\u95F4\u5C31\u5728\u6700\u8FD1\u3002"
+    oneShot: 1
+  - id: event_memory_revisit
+    displayName: "\u91CD\u8BBF\u4E66\u684C"
+    requiredEntryIds: []
+    requiredItemIds: []
+    requiredClueIds:
+    - clue_memory_desk_revisit
+    requiredNpcTalks: 0
+    completedObjective: "\u4F60\u786E\u8BA4\u4E86\u4FE1\u4E0E\u7B14\u8BB0\u4E4B\u95F4\u7684\u8054\u7CFB\uFF0C\u4F46\u5199\u4FE1\u4EBA\u7684\u8EAB\u4EFD\u4ECD\u672A\u786E\u5B9A\u3002"
+    memoryTitle: "\u8C03\u67E5\u8BB0\u5F55"
+    memoryText: "\u540C\u4E00\u5904\u5212\u75D5\uFF0C\u4E24\u6B21\u843D\u7B14\u3002\u8FD9\u95F4\u5C4B\u5B50\u91CC\u786E\u5B9E\u6709\u4EBA\u60F3\u85CF\u8D77\u4E00\u4E2A\u540D\u5B57\u3002"
+    unlockedClueId: 
+    unlockedClueText: 
+    oneShot: 1
+  memories:
+  - id: memory_desk_revisit
+    displayName: "\u7B14\u8BB0\u672C\u7684\u9875\u89D2"
+    title: "\u8BB0\u5FC6\u7247\u6BB5 \xB7 \u88AB\u5212\u6389\u7684\u540D\u5B57"
+    text: "\u7B14\u8BB0\u7684\u9875\u89D2\u7559\u4E0B\u4E86\u4E00\u79CD\u53CD\u590D\u7EC3\u4E60\u7B7E\u540D\u7684\u75D5\u8FF9\u3002\u5B83\u4E0E\u684C\u4E0A\u4FE1\u7EB8\u7684\u5212\u75D5\u4F3C\u4E4E\u6709\u5173\uFF0C\u4F46\u4ECD\u4E0D\u8DB3\u4EE5\u786E\u8BA4\u5199\u4FE1\u4EBA\u3002"
+    anchorEntryId: desk_main
+    requiredEntryIds:
+    - desk_main
+    - desk_note
+    requiredItemIds:
+    - item_notebook
+    requiredClueIds:
+    - clue_letter
+    fictionalTestContent: 1
